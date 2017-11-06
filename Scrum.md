@@ -1,3 +1,22 @@
+2017/11/06 ---- Scum Notes
+
+Brent -
+
+What I want to get done? Start making Menus pretty, and work on prefabs and assets
+
+What got done since yesterday? Made cat enemies and found assets
+
+What is standing in my way? New Overwatch Skins
+
+Dylan -
+
+What I want to get done? AI scripting, Win Condition 
+
+What got done since yesterday? Weapons/WeaponPickups, GameManager, Game States
+
+What is standing in my way? N/a
+
+
 2017/11/02 ---- Scum Notes
 
 Brent -

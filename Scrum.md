@@ -1,3 +1,22 @@
+2017/11/07 ---- Scum Notes
+
+Brent -
+
+What I want to get done? Start making Menus pretty, and work on prefabs and assets again
+
+What got done since yesterday? rotation on bullets, pick up moving on a lerp
+
+What is standing in my way? 3d unity project
+
+Dylan -
+
+What I want to get done? level transition, scripting for enemies
+
+
+What got done since yesterday? closed off and finished LEVEL ONE, added bullets to the guns
+
+What is standing in my way? LOL preseason/NEWchampionWHOisAMAZING
+
 2017/11/06 ---- Scum Notes
 
 Brent -
